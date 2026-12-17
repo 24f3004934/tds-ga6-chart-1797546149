@@ -1,1 +1,3 @@
-# tds-ga6-chart-1797546149
+# TDS GA6 - The chart without a CSV
+
+Automated script to fetch the chart data and submit the solution.
