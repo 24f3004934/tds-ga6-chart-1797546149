@@ -1,0 +1,7 @@
+import requests
+from bs4 import BeautifulSoup
+import json
+
+# Instructions and python script to solve the chart challenge
+# 1. Fetch the chart page (Open your chart link)
+# 2. Extract values and format as JSON matching the assignment
